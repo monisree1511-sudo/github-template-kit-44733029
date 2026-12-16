@@ -41,6 +41,17 @@ Crop Yield Advisory Assistant is a Python-based web application developed using 
 
 The application analyses agricultural data, including rainfall, fertilizer usage, crop details, districts and yield information. It provides interactive visualizations and AI-powered agricultural insights to help users understand crop yield patterns.
 
+
+
+
+
+
+https://github.com/user-attachments/assets/b9b08cc6-02bb-4755-990b-1e001aa6b22a
+
+
+
+
+
 ### Objectives
 
 - Analyse crop yield datasets.
