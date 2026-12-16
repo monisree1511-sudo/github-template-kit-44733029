@@ -51,6 +51,10 @@ The application also supports English and Tamil interfaces, along with voice-bas
 
 
 
+https://github.com/user-attachments/assets/726a941b-e964-4ccc-b1d1-079768bd8714
+
+
+
 
 
 
