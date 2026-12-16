@@ -131,8 +131,6 @@ Upload a valid dataset containing the required agricultural information through 
 - yield_qtl
 
 ### Future Enhancements
-
-- Support additional dataset formats such as Excel and JSON.
 - Improve crop yield prediction using machine learning.
 - Add more interactive dashboard features.
 - Provide advanced agricultural recommendations.
